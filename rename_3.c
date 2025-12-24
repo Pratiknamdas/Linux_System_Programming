@@ -1,0 +1,26 @@
+#include<stdio.h>
+#include<fcntl.h>
+#include<string.h>
+#include<errno.h>
+
+
+int main()
+{
+
+    int iRet = 0;
+
+    iRet = rename("./December.txt","./test/Hello.txt");           //best practice
+
+    if(iRet ==0)
+    {
+        printf("Rename sucessful\n");
+    }
+    else
+    {
+        printf("%s\n",strerror(errno));
+        return -1;
+    }
+
+
+    return 0;
+}
