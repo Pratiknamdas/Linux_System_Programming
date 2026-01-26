@@ -48,6 +48,8 @@
     calloc()
     realloc()
     free()
+    mmap()
+    munmap()
 
 =======================
 # PROCESS SUBSYSTEM
@@ -60,8 +62,23 @@
     sleep()
     exit()
     _exit()
+    atexit()
+    nice()
+    getpriority()
+    setpriority()
 
+    #IPC
 
+    mkfifo()
+    pipe()
+    shmget()
+    shmat()
+    shmdt()
+    msgget()
+    msgsnd()
+    msgrcv()
+    signal()
+    kill()
 
 
 */
